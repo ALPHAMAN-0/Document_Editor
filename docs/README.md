@@ -1,28 +1,46 @@
-# Document Editor documentation
+# Document Editor: documentation
 
-Last reviewed: 2026-12-05. These docs describe the code as it is in the repository.
-Where the root `README.md` describes a feature that the code does not have, these docs say so.
+Document Editor is a Next.js 16 web app for writing rich-text documents. Signed-in users sign in
+with Google or GitHub, then create, edit and move their documents to a trash list. The data is
+stored in PostgreSQL through Prisma.
 
-## What is in this folder
+## The five pillars
 
-| Folder or file | Holds |
-|----------------|-------|
-| [architecture/](architecture/README.md) | arc42 architecture documentation, one file per section (12 sections) |
-| [adr/](adr/README.md) | Architecture Decision Records (ADRs) and the ADR template |
-| [requirements/traceability-matrix.md](requirements/traceability-matrix.md) | Requirements traceability matrix (RTM): requirements, design, code, tests and status |
+| # | Pillar | What it answers | Start here |
+|---|--------|-----------------|------------|
+| 1 | Docs as Code | How these docs are written, reviewed and kept current | [01-docs-as-code](01-docs-as-code/README.md) |
+| 2 | arc42 | The whole architecture, in 12 standard sections | [02-arc42](02-arc42/README.md) |
+| 3 | C4 model | Architecture diagrams: context, containers, components, code | [03-c4-model](03-c4-model/README.md) |
+| 4 | ADR (MADR) | Why each significant technical decision was made | [04-adr](04-adr/README.md) |
+| 5 | RTM | Requirement, design, code and test, and the gaps | [05-rtm](05-rtm/README.md) |
 
-Other architecture notes that already exist at the repository root:
+## Where to start
 
-- `ARCHITECTURE.md` (short directory map and component index)
-- `CLAUDE.md` (commands and rules for AI coding agents)
+| You are… | Read |
+|----------|------|
+| New to the project | [arc42 §1 Introduction](02-arc42/01-introduction-and-goals.md), then [C4 Level 1](03-c4-model/01-system-context.md) and [Level 2](03-c4-model/02-container.md) |
+| About to change the code | [Docs as Code guide](01-docs-as-code/README.md) and [ADR index](04-adr/README.md) |
+| Reviewing or testing | [Traceability matrix](05-rtm/README.md) |
+| Running or deploying it | [arc42 §7 Deployment view](02-arc42/07-deployment-view.md) |
 
-## Docs as code
+## Other documentation
 
-These rules apply to every change in this repository.
+These files are outside `docs/` and were not written by this documentation set. They were not
+changed by it. Some describe planned features that the code does not have (see
+[arc42 §11](02-arc42/11-risks-and-technical-debt.md), risk R-10).
 
-- The docs live in the repository, next to the code. There is no separate wiki.
-- The docs are Markdown. Diagrams are Mermaid, so they render on GitHub.
-- A change to the code that changes the architecture also changes the docs in the same pull request.
-- A new architectural decision gets a new ADR. Never rewrite an accepted ADR. To change a decision, write a new ADR that supersedes the old one, and set the old ADR's status to `superseded`.
-- Every new requirement gets a row in the RTM. The row names the design, the code and the test (or says that there is no test).
-- Relative links connect the files. Do not paste the same content into two files. Link to it instead.
+- [README.md](../README.md): the project readme, with setup steps and a feature list.
+- [ARCHITECTURE.md](../ARCHITECTURE.md): a short directory map and component index.
+- [plan.md](../plan.md): the original plan, including the planned real-time design.
+- [CLAUDE.md](../CLAUDE.md): commands and rules for AI coding agents.
+- [Instruction.md](../Instruction.md): setup instructions for generating project notes.
+- Topic notes at the root: [Auth.md](../Auth.md), [Database.md](../Database.md),
+  [API_Routes.md](../API_Routes.md), [App_Router.md](../App_Router.md),
+  [Prisma_Client.md](../Prisma_Client.md), [Editor_Store.md](../Editor_Store.md),
+  [Editor_UI.md](../Editor_UI.md), [Layout_UI.md](../Layout_UI.md). Not checked line by line in this update.
+
+## Status
+
+| Generated | Commit | Scope |
+|-----------|--------|-------|
+| 2026-12-06 | `93b5afd` | Whole repository: migrated from the 2026-12-05 layout (arc42, ADRs and RTM) to the five pillars |
