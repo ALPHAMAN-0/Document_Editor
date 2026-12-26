@@ -7,7 +7,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint",
+    "lint": "eslint .",
     "db:migrate": "prisma migrate dev",
     "db:push": "prisma db push",
     "db:seed": "tsx prisma/seed.ts",
@@ -49,11 +49,11 @@
     "clsx": "^2.1.1",
     "lowlight": "^3.3.0",
     "lucide-react": "^0.577.0",
-    "next": "^16.2.0",
-    "next-auth": "^4.24.13",
+    "next": "^16.5.3",
+    "next-auth": "^4.24.15",
     "postcss": "^8.5.8",
-    "react": "^19.2.4",
-    "react-dom": "^19.2.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "tailwind-merge": "^3.5.0",
     "tailwindcss": "^4.2.2",
     "typescript": "^5.9.3",
@@ -61,7 +61,7 @@
   },
   "devDependencies": {
     "eslint": "^9.39.4",
-    "eslint-config-next": "^16.2.0",
+    "eslint-config-next": "^16.5.3",
     "prisma": "^6.19.2"
   }
 }
