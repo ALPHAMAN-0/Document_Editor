@@ -36,3 +36,7 @@ next-env.d.ts
 # prisma
 prisma/*.db
 prisma/*.db-journal
+
+# env files (never commit real values)
+.env*
+!.env.example

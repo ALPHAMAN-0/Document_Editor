@@ -3,7 +3,7 @@ tags: [architecture, Document_Editor]
 ---
 
 ## Stack
-- TypeScript, Next.js 16 (App Router) — package.json "next": "^16.2.0"
+- TypeScript, Next.js 16 (App Router) — package.json "next": "^16.5.3"
 - React 19, Zustand (state) — package.json dependencies
 - Tiptap 3 / ProseMirror rich-text editor — package.json @tiptap/* deps
 - Prisma ORM (prisma/schema.prisma) + Auth.js/NextAuth v4, Tailwind CSS v4
